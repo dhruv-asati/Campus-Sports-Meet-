@@ -47,7 +47,7 @@ if(sportsForm){
 
         let message = document.getElementById("sportsMessage");
 
-        let regPattern = /^[A-Z]{2}[0-9]{3}$/;
+        let regPattern = /^[A-Z]{2}\.[A-Z]{2}\.[A-Z0-9]{2}[A-Z]{3}\d{5}$/;
 
         let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
 
@@ -171,7 +171,7 @@ if(feedbackForm){
 
         let summary = document.getElementById("summary");
 
-        let regPattern = /^[A-Z]{2}\.[A-Z]{2}\.[A-Z0-9]{2}[A-Z]{3}\d{5}$/;; 
+        let regPattern = /^[A-Z]{2}\.[A-Z]{2}\.[A-Z0-9]{2}[A-Z]{3}\d{5}$/; 
 
         if(!regPattern.test(reg)){
 
