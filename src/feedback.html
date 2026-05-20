@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Campus Sports Meet 2026</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sports.html">Sports Events</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="feedback-section">
+
+    <h2>Event Feedback Form</h2>
+
+    <form id="feedbackForm">
+
+        <div class="form-grid">
+
+            <input type="text" id="fbName" placeholder="Student Name">
+
+            <input type="text" id="fbReg" placeholder="Register Number">
+
+            <select id="fbEvent">
+                <option value="">Select Event</option>
+                <option>Cricket</option>
+                <option>Football</option>
+                <option>Chess</option>
+                <option>Basketball</option>
+                <option>Table Tennis</option>
+            </select>
+
+            <select id="rating">
+                <option value="">Select Rating</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+
+        </div>
+
+        <textarea id="comments" placeholder="Write your feedback here"></textarea>
+
+        <button type="submit">Submit Feedback</button>
+
+        <p id="feedbackMessage"></p>
+
+    </form>
+
+    <div class="summary-box">
+        <h3>Feedback Summary</h3>
+        <p id="summary"></p>
+    </div>
+
+</section>
+
+<footer>
+    <p>Campus Sports Meet 2026</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

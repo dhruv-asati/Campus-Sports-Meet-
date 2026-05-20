@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Campus Sports Meet 2026</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sports.html">Sports Events</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="events-section">
+
+    <h2>Sports Events</h2>
+
+    <div class="event-grid">
+        <!-- event ka main box -->
+        <div class="event-card">
+            <img src="images/cricket.jpg" alt="Cricket">
+            <h3>Cricket</h3>
+            <p><b>Event ID:</b> SP101</p>
+            <p><b>Category:</b> Team</p>
+            <p><b>Date:</b> 14 Feb 2026 - 10 AM</p>
+            <p><b>Venue:</b> Main Ground</p>
+            <p><b>Fee:</b> ₹2000/-</p>
+
+            <p class="open">Status: Open</p>
+        </div>
+
+        <div class="event-card">
+            <img src="images/football.jpg" alt="Football">
+            <h3>Football</h3>
+            <p><b>Event ID:</b> SP102</p>
+            <p><b>Category:</b> Team</p>
+            <p><b>Date:</b> 15 Feb 2026 - 9 AM</p>
+            <p><b>Venue:</b> Football Turf</p>
+            <p><b>Fee:</b> ₹1000/-</p>
+
+            <p class="open">Status: Open</p>
+        </div>
+
+        <div class="event-card">
+            <img src="images/chess.jpg" alt="Chess">
+            <h3>Chess</h3>
+            <p><b>Event ID:</b> SP103</p>
+            <p><b>Category:</b> Individual</p>
+            <p><b>Date:</b> 16 Feb 2026 - 11 AM</p>
+            <p><b>Venue:</b> Seminar Hall</p>
+            <p><b>Fee:</b> ₹500/-</p>
+            <p class="closed">Status: Closed</p>
+        </div>
+        <div class="event-card">
+            <img src="images/basketball.jpg" alt="Basketball">
+            <h3>Basketball</h3>
+            <p><b>Event ID:</b> SP104</p>
+            <p><b>Category:</b> Team</p>
+            <p><b>Date:</b> 17 Feb 2026 - 2 PM</p>
+            <p><b>Venue:</b> Court Area</p>
+            <p><b>Fee:</b> ₹800/-</p>
+            <p class="open">Status: Open</p>
+        </div>
+        <div class="event-card">
+            <img src="images/tt.jpg" alt="Table Tennis">
+            <h3>Table Tennis</h3>
+            <p><b>Event ID:</b> SP105</p>
+            <p><b>Category:</b> Individual</p>
+            <p><b>Date:</b> 18 Feb 2026 - 1 PM</p>
+            <p><b>Venue:</b> Indoor Stadium</p>
+            <p><b>Fee:</b> ₹100/-</p>
+
+            <p class="open">Status: Open</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="form-section">
+
+    <h2>Student Registration  Form</h2> 
+
+    <form id="sportsForm">
+
+        <div class="form-grid">
+
+            <input type="text" id="studentName" placeholder="Student Name">
+            <input type="text" id="regNo" placeholder="Register Number (Ex: BL.SC.U4XXX123)">
+
+            <input type="text" id="email" placeholder="Email ID">
+
+            <input type="text" id="mobile" placeholder="Mobile Number">
+
+            <input type="text" id="department" placeholder="Department">
+
+            <select id="year">
+                <option value="">Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+
+            <select id="eventSelect">
+                <option value="">Choose Event</option>
+                <option value="Cricket">Cricket</option>
+                <option value="Football">Football</option>
+                <option value="Chess">Chess</option>
+                <option value="Basketball">Basketball</option>
+                <option value="Table Tennis">Table Tennis</option>
+            </select>
+
+            <select id="type">
+                <option value="">Participation Type</option>
+                <option value="Individual">Individual</option>
+                <option value="Team">Team</option>
+            </select>
+
+            <input type="text" id="teamName" placeholder="Team Name">
+
+            <input type="number" id="teamMembers" placeholder="Number of Team Members(2-6)">
+
+        </div>
+
+        <button type="submit">Register Now</button>
+
+        <p id="sportsMessage"></p>
+
+    </form>
+
+</section>
+<section class="table-section">
+
+    <h2>Registered Participants</h2>
+
+    <table id="registrationTable">
+
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Register No</th>
+                <th>Department</th>
+                <th>Event</th>
+                <th>Type</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<footer>
+    <p>Department of Computer Science & Engineering</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
